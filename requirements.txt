@@ -1,0 +1,9 @@
+langchain
+langchain-chroma
+lark
+sentence-transformers
+transformers
+accelerate
+bitsandbytes
+langchain_community
+langchain_openai

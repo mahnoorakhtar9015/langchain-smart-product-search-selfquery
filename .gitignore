@@ -1,0 +1,91 @@
+# -----------------
+# Python Cache Files
+# -----------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.pot
+*.py[cod]
+*$py.class
+
+# -----------------
+# Virtual Environments
+# -----------------
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# -----------------
+# Jupyter Checkpoints
+# -----------------
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# -----------------
+# VSCode / IDE Files
+# -----------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# -----------------
+# LangChain / Chroma / Vector DB Cache
+# -----------------
+.cache/
+*.cache
+*.db
+*.faiss
+*.chroma
+*.pkl
+
+# -----------------
+# HuggingFace Models Cache
+# -----------------
+huggingface_cache/
+*.h5
+*.ckpt
+*.safetensors
+
+# -----------------
+# Azure / API Keys / Secrets
+# -----------------
+*.env
+*.ini
+*.cfg
+*.toml
+
+# -----------------
+# Data Files
+# -----------------
+data/
+*.csv
+*.tsv
+*.xlsx
+*.json
+*.parquet
+
+# -----------------
+# Generated Reports & Logs
+# -----------------
+logs/
+outputs/
+*.html
+*.pdf
+*.docx
+*.pptx
+
+# -----------------
+# OS Generated Files
+# -----------------
+.DS_Store
+Thumbs.db
